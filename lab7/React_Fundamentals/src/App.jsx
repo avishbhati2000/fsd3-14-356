@@ -1,27 +1,34 @@
 
-import { useState } from "react";
-import SeriesList from "./components/SeriesList.jsx";
-import Mybutton from "./components/Mybutton.jsx";
-import Products from "./components/Products.jsx";
+// import { useState } from "react";
+// import SeriesList from "./components/SeriesList.jsx";
+// import Mybutton from "./components/Mybutton.jsx";
+// import Products from "./components/Products.jsx";
 
 
-export default function App() {
-  // let counter = 1;
-  // const [counter, setCounter] = useState(10);
+// export default function App() {
+//   // let counter = 1;
+//   // const [counter, setCounter] = useState(10);
 
-  // function handleClick() {
-  //   counter++;
-  //   setCounter(counter + 1);
-  //   console.log("Counter: ", counter);
-  // }
+//   // function handleClick() {
+//   //   counter++;
+//   //   setCounter(counter + 1);
+//   //   console.log("Counter: ", counter);
+//   // }
 
-  return (
-    <>
-      <Mybutton />
-      <Mybutton />
-      <Mybutton />
-      <Mybutton />
-      <Products/>
-    </>
-  );
+//   return (
+//     <>
+//       <Mybutton />
+//       <Mybutton />
+//       <Mybutton />
+//       <Mybutton />
+//       <Products/>
+//     </>
+//   );
+// }
+
+
+import Login from "./components/Login";
+
+export default function App(){
+  return <Login/>
 }
